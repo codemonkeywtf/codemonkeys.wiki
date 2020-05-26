@@ -1,1 +1,1 @@
-[Codemonkey Discord](https://discord.gg/S4UPTe4)
+[Codemonkey Discord Invitation](https://discord.gg/S4UPTe4)
