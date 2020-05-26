@@ -1,6 +1,7 @@
 [Home](https://github.com/codemonkeywtf/codemonkeys/wiki)<br/>
 <details><summary>Links</summary>
 <p>
+
 - [APIs](apis)
 - [CSS]()
 - [Database](dbs)
@@ -14,5 +15,6 @@
 - [UX/UI]()
 - [VSCode]()
 - [Miscelaneous]()
+
 </p>
 </details>
