@@ -1,3 +1,5 @@
+<body onload="thing()">
+
 ## Links to tools, books, and other resources
 <details>
   <summary style="font-size=20px;">APIs</summary>
@@ -67,7 +69,7 @@
 
 <!--
 <script>
-  window.onload() = function(){
+  function thing(){
    console.log("hello world");
   }
 </script>
