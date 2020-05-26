@@ -65,8 +65,10 @@
   [Miscelaneous]()
 </details>
 
+<!--
 <script>
   document.onload(){
    console.log("hello world");
   }
 </script>
+-->
