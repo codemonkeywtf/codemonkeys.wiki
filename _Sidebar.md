@@ -1,2 +1,2 @@
-[Home](codemonkeys/wiki)<br/>
-[Links](codemonkeys/wiki/Links)
+[Home](codemonkeywtf/codemonkeys/wiki)<br/>
+[Links](codemonkeywtf/codemonkeys/wiki/Links)
