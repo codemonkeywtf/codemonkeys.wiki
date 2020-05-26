@@ -1,4 +1,4 @@
-<body onload="thing()">
+<div onload="thing()" />
 
 ## Links to tools, books, and other resources
 <details>
