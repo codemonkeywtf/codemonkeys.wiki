@@ -1,2 +1,3 @@
 [Home](https://github.com/codemonkeywtf/codemonkeys/wiki)<br/>
-[Links](https://github.com/codemonkeywtf/codemonkeys/wiki/links)
+<details><summary>Links</summary>
+</details>
