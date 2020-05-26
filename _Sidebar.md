@@ -1,2 +1,3 @@
-+ [Home](codemonkeys/wiki)
-+ [Links](codemonkey/wiki/Links)
+[Home](codemonkeys/wiki)
+
+[Links](codemonkey/wiki/Links)
