@@ -67,7 +67,7 @@
 
 <!--
 <script>
-  document.onload(){
+  document.onload() = function(){
    console.log("hello world");
   }
 </script>
