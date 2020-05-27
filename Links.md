@@ -1,4 +1,5 @@
 ## Links to tools, books, and other resources
+##### [\<expand all\>](https://github.com/codemonkeywtf/codemonkeys/wiki/expand)
 <details>
 <summary style="font-size=20px;">APIs</summary>
 
