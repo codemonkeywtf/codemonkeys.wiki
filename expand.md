@@ -138,6 +138,10 @@ Electron based terminal
 
 [Microsoft Terminal](https://github.com/Microsoft/Terminal)<br/>
 The new Windows Terminal and the original Windows console host, all in the same place! - microsoft/terminal
+
+[Git SCM](https://git-scm.com/)<br/>
+Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
+
 ##### [\<back to top\>](#apis)
 ## [Unit Testing](#testing)
 
