@@ -51,7 +51,7 @@ RethinkDB is the first open-source scalable database built for realtime applicat
 [How to GraphQL - The Fullstack Tutorial for GraphQL](https://www.howtographql.com/)<br/>
 Fullstack GraphQL Tutorial to go from zero to production covering all basics and advanced concepts.
 
-[Database Management System Course](https://www.technical-education.com/notes/dbms/)</br>
+[Database Management System Course](https://www.technical-education.com/notes/dbms/)<br/>
 In this Course section, We will study Database Management System - DBMS all fundamentals and beginner to advance level learning for free of cost in Technical Education.
 
 ##### [\<back to top\>](#apis)
